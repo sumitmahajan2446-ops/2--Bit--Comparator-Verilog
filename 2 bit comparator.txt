@@ -1,0 +1,16 @@
+// Code your design here
+module two_bit_com(
+  input [1:0] A, B,
+  output y
+);
+  
+  wire s1, s2, s3;
+  
+  xor (s1, A[0], A[1]);
+  xor (s2, B[0], B[1]);
+  xor (s3. s1, s2);
+  
+  not (y, s3);
+  
+  
+endmodule

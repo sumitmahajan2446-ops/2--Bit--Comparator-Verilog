@@ -1,0 +1,19 @@
+// Code your testbench here
+// or browse Examples
+module two_bit_com_tb;
+
+  reg [1:0] A, B;
+  wire y;
+
+  two_bit_com uut (
+    .A(A),
+    .B(B),
+    .y(y)
+  );
+
+  initial begin
+    $dumpfile("two_bit_com.vcd");
+    $dumpvars(0, two_bit_com_tb);
+
+    A = 2'b00; B = 2'b00; #10;
+    A = 2'b00
